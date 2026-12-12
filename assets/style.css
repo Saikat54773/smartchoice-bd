@@ -38,3 +38,67 @@ footer a{color:#66778a;text-decoration:none}
 .cards{grid-template-columns:1fr}
 .feature-band{margin:15px;padding:25px}
 }
+
+/* Premium Product Cards */
+.product-card {
+  overflow: hidden;
+  border-radius: 18px;
+  background: #ffffff;
+  box-shadow: 0 8px 28px rgba(16,36,58,0.09);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 35px rgba(16,36,58,0.15);
+}
+
+.card-visual {
+  min-height: 190px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  background: linear-gradient(135deg,#e8f3ff,#d5e8fa);
+}
+
+.card-visual span {
+  font-weight: 700;
+  color: #244b70;
+}
+
+.visual-symbol {
+  font-size: 65px;
+  color: #245b91;
+}
+
+.visual-2 {
+  background: linear-gradient(135deg,#f0eaff,#e1d9ff);
+}
+
+.visual-3 {
+  background: linear-gradient(135deg,#e3f8ed,#d0f0df);
+}
+
+.card-body {
+  padding: 22px;
+}
+
+.card-body h3 {
+  color: #10243a;
+  line-height: 1.5;
+}
+
+.card-body p {
+  color: #66778a;
+  line-height: 1.7;
+}
+
+.card-body a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #1768b2;
+  font-weight: 700;
+  text-decoration: none;
+}
